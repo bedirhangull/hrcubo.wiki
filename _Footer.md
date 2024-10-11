@@ -1,1 +1,0 @@
-deneme falan aga
