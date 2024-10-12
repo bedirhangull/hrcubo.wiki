@@ -38,4 +38,24 @@ This codebase follows a structured approach, where the key directories are cmd, 
 ## DB Diagram
 
 
+**users table**
+
+| value           | type      | is_primary | is_unique | index | none |
+|-----------------|-----------|------------|-----------|-------|------|
+| id              | uuid      | +          | +         | +     | -    |
+| email           | varchar   | -          | +         | +     | -    |
+| phone           | varchar   | -          | +         | +     | -    |
+| first_name      | varchar   | -          | -         | -     | -    |
+| last_name       | varchar   | -          | -         | -     | -    |
+| role            | smallint? | -          | -         | -     | -    |
+| image_id        | uuid      | -          | -         | -     | -    |
+| is_user_premium | bool      | -          | -         | -     | -    |
+| created_at      | timestamp | -          | -         | -     | -    |
+| updated_at      | timestamp | -          | -         | -     | -    |
+| last_login_at   | timestamp | -          | -         | -     | -    |
+
+** applies table
+
+
+
 
