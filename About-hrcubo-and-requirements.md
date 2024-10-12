@@ -4,9 +4,9 @@ Hrcubo is an hr management tool. Hrcubo intends to serve places like Europe and 
 ## Main Features
 * Authorization
 * Manage Resumes
-* Create a job post then user can send a resume and manager will manage them
+* Create a job post then the user can send a resume and the manager will manage them
 * Create a team
-* Chat for teams ( not group chat for one to one )
+* Chat for teams ( not group chat just one to one )
 
 
 
