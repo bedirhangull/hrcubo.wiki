@@ -31,7 +31,7 @@ This codebase follows a structured approach, where the key directories are cmd, 
 * The handlers folder is responsible for handling incoming requests or events. This could include HTTP request handlers, gRPC servers, or event-driven consumers.
 * Repositories folder contains the data access logic, such as repositories that interact with the database.
 
-![folder structure](https://www.imghippo.com/i/97oL11728726246.png)
+![folder structure](https://i.imghippo.com/files/97oL11728726246.png)
 
 ***
 
