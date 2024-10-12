@@ -54,8 +54,85 @@ This codebase follows a structured approach, where the key directories are cmd, 
 | updated_at      | timestamp | -          | -         | -     | -    |
 | last_login_at   | timestamp | -          | -         | -     | -    |
 
-** applies table
+***
+
+**applicants table**
+
+| value      	| type      	| is_primary 	| is_unique 	| index 	| none 	|
+|------------	|-----------	|------------	|-----------	|-------	|------	|
+| id         	| uuid      	| +          	| +         	| +     	| -    	|
+| job_id     	| uuid      	| -          	| -         	| -     	| -    	|
+| first_name 	| varchar   	| -          	| -         	| +     	| -    	|
+| last_name  	| varchar   	| -          	| -         	| +     	| i    	|
+| stage      	| smallint  	| -          	| -         	| -     	| -    	|
+| email      	| varchar   	| -          	| -         	| -     	| -    	|
+| phone      	| varchar   	| -          	| -         	| -     	| -    	|
+| resume_id  	| uuid      	| -          	| -         	| +     	| -    	|
+| rate       	| smallint  	| -          	| -         	| -     	| +    	|
+| created_at 	| timestamp 	| -          	| -         	| -     	| -    	|
+| joined_at  	| timestamp 	| -          	| -         	| -     	| -    	|
+
+***
+
+**saved applicants table**
+
+| value      | type      | is_primary | is_unique | index | none |
+|------------|-----------|------------|-----------|-------|------|
+| id         | uuid      | +          | +         | +     | -    |
+| user_id    | uuid      | -          | -         | +     | -    |
+| applier_id | uuid      | -          |           |       |      |
+| created_at | timestamp | -          | -         | -     | -    |
+| updated_at | timestamp | -          | -         | -     | -    |
 
 
+***
+
+
+**invites table**
+
+| value      	| type      	| is_primary 	| is_unique 	| index 	| none 	|
+|------------	|-----------	|------------	|-----------	|-------	|------	|
+| id         	| uuid      	| +          	| +         	| +     	| -    	|
+| from_id    	| uuid      	| -          	| -         	| +     	| -    	|
+| to_id      	| uuid      	| -          	| -         	| +     	| -    	|
+| team_id    	| uuid      	| -          	| -         	| -     	| -    	|
+| status     	| varchar   	| -          	| -         	| -     	| -    	|
+| team_name  	| varchar   	| -          	| -         	| -     	| -    	|
+| created_at 	| timestamp 	| -          	| -         	| -     	| -    	|
+| updated_at 	| timestamp 	| -          	| -         	| -     	| -    	|
+
+***
+
+**assets table**
+
+| value      	| type      	| is_primary 	| is_unique 	| index 	| none 	|
+|------------	|-----------	|------------	|-----------	|-------	|------	|
+| id         	| uuid      	| +          	| +         	| +     	| -    	|
+| user_id    	| uuid      	| -          	| -         	| +     	| -    	|
+| file_name  	| varchar   	| -          	| -         	| -     	| -    	|
+| file_type  	| varchar   	| -          	| -         	| -     	| -    	|
+| file_path  	| text      	| -          	| +         	| -     	| -    	|
+| created_at 	| timestamp 	| -          	| -         	| -     	| -    	|
+| updated_at 	| timestamp 	| -          	| -         	| -     	| -    	|
+
+***
+
+**teams table**
+
+| value          	| type      	| is_primary 	| is_unique 	| index 	| none 	|
+|----------------	|-----------	|------------	|-----------	|-------	|------	|
+| id             	| uuid      	| +          	| +         	| +     	| -    	|
+| team_name      	| varchar   	| -          	| -         	| +     	| -    	|
+| team_image_url 	| uuid      	| -          	| -         	| -     	| -    	|
+| created_at     	| timestamp 	| -          	| -         	| -     	| -    	|
+| updated_at     	| timestamp 	| -          	| -         	| -     	| -    	|
+
+**user teams table**
+
+| value     	| type      	| is_primary 	| is_unique 	| index 	| none 	|
+|-----------	|-----------	|------------	|-----------	|-------	|------	|
+| id        	| uuid      	| +          	| +         	| +     	| -    	|
+| team_id   	| uuid      	| -          	| +         	| -     	| -    	|
+| joined_at 	| timestamp 	| -          	| -         	| -     	| -    	|
 
 
