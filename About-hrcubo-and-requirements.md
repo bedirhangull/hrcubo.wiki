@@ -5,7 +5,7 @@ Hrcubo is an hr management tool. Hrcubo intends to serve places like Europe and 
 * Hrcubo can store the CVs and information of people who apply for job postings within the CV bank.
 1. It is critical for the stored CVs to be durable.
 2. ~1M CV will stored per month information of who applies for job postings 
-3. The consistency level of the CVs may be low, but they must be durable.
+3. The consistency level of the CVs may be low, but must be durable.
 
 ## Features
 * Authorization with email. Google and apple
