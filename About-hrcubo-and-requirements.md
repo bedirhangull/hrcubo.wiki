@@ -1,6 +1,15 @@
 # Serve of hrcubo
 Hrcubo is an hr management tool. Hrcubo intends to serve places like Europe and the UK in general. 
 
+## Main Features
+* Authorization
+* Manage Resumes
+* Create a job post then user can send a resume and manager will manage them
+* Create a team
+* Chat for teams ( not group chat for one to one )
+
+
+
 ## Critical Features
 * Hrcubo can store the CVs and information of people who apply for job postings within the CV bank.
 1. It is critical for the stored CVs to be durable.
