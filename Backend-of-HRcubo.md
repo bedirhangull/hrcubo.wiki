@@ -35,4 +35,6 @@ This codebase follows a structured approach, where the key directories are cmd, 
 
 ***
 
+## API Design of Hrcubo
+
 
