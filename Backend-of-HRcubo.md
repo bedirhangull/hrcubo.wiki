@@ -61,7 +61,6 @@ This codebase follows a structured approach, where the key directories are cmd, 
 | value      	| type      	| is_primary 	| is_unique 	| index 	| none 	|
 |------------	|-----------	|------------	|-----------	|-------	|------	|
 | id         	| uuid      	| +          	| +         	| +     	| -    	|
-| job_id     	| uuid      	| -          	| -         	| -     	| -    	|
 | first_name 	| varchar   	| -          	| -         	| +     	| -    	|
 | last_name  	| varchar   	| -          	| -         	| +     	| i    	|
 | stage      	| smallint  	| -          	| -         	| -     	| -    	|
@@ -134,5 +133,29 @@ This codebase follows a structured approach, where the key directories are cmd, 
 | id        	| uuid      	| +          	| +         	| +     	| -    	|
 | team_id   	| uuid      	| -          	| +         	| -     	| -    	|
 | joined_at 	| timestamp 	| -          	| -         	| -     	| -    	|
+
+***
+
+**applications table**
+
+| value      	| type      	| is_primary 	| is_unique 	| index 	| none 	|
+|------------	|-----------	|------------	|-----------	|-------	|------	|
+| id         	| uuid      	| +          	| +         	| +     	| -    	|
+| job_id     	| uuid      	| -          	| -         	| -     	| -    	|
+| applied_at 	| timestamp 	| -          	| -         	| -     	| -    	|
+| updated_at 	| timestamp 	| -          	| -         	| -     	| -    	|
+
+***
+
+** jobs table**
+
+| value        	| type      	| is_primary 	| is_unique 	| index 	| none 	|
+|--------------	|-----------	|------------	|-----------	|-------	|------	|
+| id           	| uuid      	| +          	| +         	| +     	| -    	|
+| team_id      	| uuid      	| -          	| -         	| +     	| -    	|
+| description  	| uuid      	| -          	| -         	| -     	| -    	|
+| created_from 	| uuid      	| -          	| -         	| -     	| -    	|
+| created_at   	| timestamp 	| -          	| -         	| -     	| -    	|
+| updated_at   	| timestamp 	| -          	| -         	| -     	| -    	|
 
 
