@@ -1,4 +1,4 @@
-## Folder structure of codebase
+## Folder structure of services
 
 This codebase follows a structured approach, where the key directories are cmd, pkg, and internal. This structure helps to maintain clean code organization and separates concerns efficiently. While the folder structure may vary slightly across different services, the following structure is common:
 
