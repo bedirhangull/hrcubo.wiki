@@ -151,7 +151,7 @@ link of db diagram: https://drawsql.app/teams/hrcubo/diagrams/hrcubo
 
 ***
 
-** jobs table**
+**jobs table**
 
 | value        	| type      	| is_primary 	| is_unique 	| index 	| none 	|
 |--------------	|-----------	|------------	|-----------	|-------	|------	|
