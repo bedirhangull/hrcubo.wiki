@@ -39,7 +39,7 @@ This codebase follows a structured approach, where the key directories are cmd, 
 
 link of db diagram: https://drawsql.app/teams/hrcubo/diagrams/hrcubo
 
-![db_diagram_of_hrcubo](https://i.imghippo.com/files/fkOMc1728838360.png)
+![db_diagram_of_hrcubo](https://i.imghippo.com/files/pQyvm1729171694.png)
 
 
 **users table**
