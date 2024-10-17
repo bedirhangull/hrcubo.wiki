@@ -15,7 +15,7 @@
 * I wrote service code for connection to the RPC service
 * I completed the dependency injection on the main.go file ( just server, DB, config )
 
-# Day 3 ( Oct 16 )
+# Day 4 ( Oct 16 )
 * I wrote my auth service using grpc
 
 
