@@ -163,4 +163,31 @@ link of db diagram: https://drawsql.app/teams/hrcubo/diagrams/hrcubo
 | created_at   	| timestamp 	| -          	| -         	| -     	| -    	|
 | updated_at   	| timestamp 	| -          	| -         	| -     	| -    	|
 
+***
+
+**notifications table in the mongo**
+
+| value                	| type      	| is_primary 	| is_unique 	| index 	| none 	|
+|----------------------	|-----------	|------------	|-----------	|-------	|------	|
+| id                   	| uuid      	| +          	| +         	| +     	| -    	|
+| from_id              	| uuid      	| -          	| -         	| -     	| -    	|
+| to_id                	| uuid      	| -          	| -         	| -     	| -    	|
+| notification_title   	| varchar   	| -          	| -         	| -     	| -    	|
+| notification_content 	| varchar   	| -          	| -         	| -     	| -    	|
+| created_at           	| timestamp 	| -          	| -         	| -     	| -    	|
+| updated_at           	| timestamp 	| -          	| -         	| -     	| -    	|
+
+***
+
+**logs table in the mongo**
+
+| value             	| type      	| is_primary 	| is_unique 	| index 	| none 	|
+|-------------------	|-----------	|------------	|-----------	|-------	|------	|
+| id                	| uuid      	| +          	| +         	| +     	| -    	|
+| from_id           	| uuid      	| -          	| -         	| -     	| -    	|
+| event             	| varchar   	| -          	| -         	| -     	| -    	|
+| event_description 	| varchar   	| -          	| -         	| -     	| -    	|
+| created_at        	| timestamp 	| -          	| -         	| -     	| -    	|
+| updated_at        	| timestamp 	| -          	| -         	| -     	| -    	|
+
 
