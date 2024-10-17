@@ -48,6 +48,7 @@ link of db diagram: https://drawsql.app/teams/hrcubo/diagrams/hrcubo
 |-----------------|-----------|------------|-----------|-------|------|
 | id              | uuid      | +          | +         | +     | -    |
 | email           | varchar   | -          | +         | +     | -    |
+| password        | varchar   | -          | +         | -     | -    |
 | phone           | varchar   | -          | +         | +     | -    |
 | first_name      | varchar   | -          | -         | -     | -    |
 | last_name       | varchar   | -          | -         | -     | -    |
