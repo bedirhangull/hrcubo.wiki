@@ -18,6 +18,27 @@
 # Day 4 ( Oct 16 )
 * I wrote my auth service using grpc
 
+# Day 5 ( Oct 17 )
+* I wrote Register, Login, UpdateUser and Delete User
+* I wrote a queries with Query Generator for PostgreSQL 
+
+# Day 6 ( Oct 18 )
+* I wrote yaml file for auth service
+* I will use knative for services
+
+# Day 7 ( Oct 19 )
+* I updated SQL file
+* I think it is necessary to change the folder structure
+
+# Day 8 ( Oct 20 )
+* I tried to load test our auth service but the load test didn't work ( hey cli )
+* Also today I lost a lot of time for resolve .env and configmap problems
+* I want to complete the auth service tomorrow also I will do a load test for the service
+
+
+
+
+
 
 
 
