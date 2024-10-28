@@ -47,8 +47,20 @@ This codebase follows a structured approach, where the key directories are cmd, 
 * **config/:** Configuration management
 * **grpcserver/:** gRPC server implementations
 * **proto/:** Protocol buffer definitions and generated code
-* **config/:** Configuration management
-* **config/:** Configuration management
+* **storage/:** Database and cache implementations
+* **core/:** Contains the business logic and domain definitions
+* **domain/:** Defines the domain models and entities of the application
+* **port/:** Defines interfaces and contracts between external systems and internal services
+* **service/:** Contains the application services that implement the business logic
+* **test/:** Contains test-related files and utilities
+
+## Key Architecture Concepts
+
+1. * Domain Models: Core business entities and rules defined in the domain folder
+1. * Ports: Interface definitions that specify how the application interacts with external systems
+1. * Adapters: Implementations of the ports, handling external concerns like databases and API endpoints
+1. * Services: Implementation of core business logic, orchestrating domain models and ports
+1. * Repositories: Data access implementations within storage adapters
 
 ![folder structure](https://i.imghippo.com/files/97oL11728726246.png)
 
