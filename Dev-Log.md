@@ -35,6 +35,19 @@
 * Also today I lost a lot of time for resolve .env and configmap problems
 * I want to complete the auth service tomorrow also I will do a load test for the service
 
+# Day 9 ( Oct 28 )
+* I completed auth services without JWT
+* I changed something in the db schema and SQL file
+* Migration for PostgreSQL completed 
+* I wrote yaml file for auth-service using Knative
+* I tried a load test for auth-service with GRPCURL
+* I changed the folder structure also i will update doc
+* I created a docker hub repository for images ( https://hub.docker.com/repository/docker/bedirhangull/hrcubo-auth-service/general )
+
+
+
+
+
 
 
 
