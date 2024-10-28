@@ -27,12 +27,12 @@
 * I will use knative for services
 
 # Day 7 ( Oct 19 )
-* I updated SQL file
+* I updated the SQL file
 * I think it is necessary to change the folder structure
 
 # Day 8 ( Oct 20 )
 * I tried to load test our auth service but the load test didn't work ( hey cli )
-* Also today I lost a lot of time for resolve .env and configmap problems
+* Also today I lost a lot of time for resolve .env and config map problems
 * I want to complete the auth service tomorrow also I will do a load test for the service
 
 # Day 9 ( Oct 28 )
@@ -41,8 +41,14 @@
 * Migration for PostgreSQL completed 
 * I wrote yaml file for auth-service using Knative
 * I tried a load test for auth-service with GRPCURL
-* I changed the folder structure also i will update doc
+* I changed the folder structure also I will update doc
 * I created a docker hub repository for images ( https://hub.docker.com/repository/docker/bedirhangull/hrcubo-auth-service/general )
+
+# Day 10 ( Oct 29 )
+* I decided to develop cli tool for generating a hexagonal folder structure generator tool. Cause I will create a lot of microservice for the project, I need to create this folder structure. 
+Project Link: https://github.com/bedirhangull/hexcraft
+* tomorrow I will develop a log service
+
 
 
 
