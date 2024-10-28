@@ -44,6 +44,7 @@ This codebase follows a structured approach, where the key directories are cmd, 
 * **pkg/:** Contains external packages meant to be reusable by other projects. Anything in this folder is public and can be shared across different projects.
 * **internal/:** Houses the core business logic of the application. Everything within internal is private to this project and cannot be imported by other projects, ensuring encapsulation.
 * > adapter/: Contains implementations of the interfaces defined in core/port
+* > > **config/:** Configuration management
 
 ![folder structure](https://i.imghippo.com/files/97oL11728726246.png)
 
