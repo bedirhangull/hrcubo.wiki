@@ -41,13 +41,9 @@ This codebase follows a structured approach, where the key directories are cmd, 
 ## Key Directory Explanations
 
 * **cmd/:** Contains the entry points for the application. This is where the main.go files are located.
-* The pkg directory holds external packages that are meant to be reusable by other projects. Anything in this folder is public and can be shared across different projects.
-* The internal directory houses the core business logic of the application. Everything within internal is private to this project and cannot be imported by other projects, ensuring encapsulation.
-* Domain folder defines the domain models and entities of the application. It contains the core structures, types, and business rules that make up the domain.
-* The ports define interfaces and contracts that drive the interaction between external systems and the internal services. 
-* This contains the application services that implement the business logic. 
-* The handlers folder is responsible for handling incoming requests or events. This could include HTTP request handlers, gRPC servers, or event-driven consumers.
-* Repositories folder contains the data access logic, such as repositories that interact with the database.
+* **pkg/:** Contains external packages meant to be reusable by other projects. Anything in this folder is public and can be shared across different projects.
+* **internal/:** Houses the core business logic of the application. Everything within internal is private to this project and cannot be imported by other projects, ensuring encapsulation.
+* > adapter/: Contains implementations of the interfaces defined in core/port
 
 ![folder structure](https://i.imghippo.com/files/97oL11728726246.png)
 
