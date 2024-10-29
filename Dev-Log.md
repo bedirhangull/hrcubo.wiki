@@ -49,6 +49,11 @@
 Project Link: https://github.com/bedirhangull/hexcraft
 * tomorrow I will develop a log service
 
+# Day 11 ( Oct 29 )
+* Today I tried to publish hexcraft in homebrew but I didn't 
+* But you can use with brew tap : https://github.com/bedirhangull/hexcraft 
+* I will write readme file for this cli tool
+
 
 
 
