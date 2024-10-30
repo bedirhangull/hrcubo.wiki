@@ -16,4 +16,8 @@ autoscaling.knative.dev/maxScale: "10"  # Maximum number of pods
 ```
 containerConcurrency: 10 
 ```
+* Each pod handles up to 10 concurrent requests
+* Prevents pod overload while maximizing resource utilization
+* Helps maintain stable response times under load
+> But, the containerConcurrency value for this service is not realistic at all, so I will edit it in the future. 
 
