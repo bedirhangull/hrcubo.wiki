@@ -54,6 +54,8 @@ Project Link: https://github.com/bedirhangull/hexcraft
 * But you can use with brew tap : https://github.com/bedirhangull/hexcraft 
 * I will write readme file for this cli tool
 
+# Day 12 ( Oct 31 )
+*  Today I have tried to build a highly available PostgreSQL and mongoDB environment, but after today I will continue with the helm.
 
 
 
