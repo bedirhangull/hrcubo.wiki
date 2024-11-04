@@ -54,8 +54,33 @@ Project Link: https://github.com/bedirhangull/hexcraft
 * But you can use with brew tap : https://github.com/bedirhangull/hexcraft 
 * I will write readme file for this cli tool
 
-# Day 12 ( Oct 31 )
-*  Today I have tried to build a highly available PostgreSQL and mongoDB environment, but after today I will continue with the helm.
+# Day 12 (Oct 31)
+* Successfully implemented HA (High Availability) setup for PostgreSQL
+* Started MongoDB HA configuration but decided to transition to Helm for better management
+* Key learnings: Stateful application deployment challenges in Kubernetes
+
+# Day 13 (Nov 2)
+* Attempted Helm implementation for log service
+* Encountered challenges with MongoDB Helm charts - documented specific issues
+* Successfully developed CRUD endpoints: create and delete logs
+* Decision: Will proceed with Helm for PostgreSQL due to its simpler structure
+
+# Day 14 (Nov 3)
+* Continued service development:
+  - Implemented create log functionality
+  - Implemented delete log functionality
+
+# Day 15 (Nov 4)
+* Completed log service implementation:
+  - Added list all logs endpoint
+  - Added get log by ID endpoint
+* Infrastructure improvements:
+  - Created MongoDB Kubernetes manifests
+  - Implemented log-service with Knative
+* Performance testing:
+  - Conducted load tests using hey CLI
+
+
 
 
 
