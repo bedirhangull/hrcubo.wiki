@@ -80,6 +80,23 @@ Project Link: https://github.com/bedirhangull/hexcraft
 * Performance testing:
   - Conducted load tests using hey CLI
 
+# Day 15 (Nov 5)
+* Implemented tests for log service
+* Evaluated Bazel but decided against it for HRcubo, as the project will primarily use a single programming language. May reconsider if project expands to multiple languages.
+
+# Day 16 (Nov 6)
+* Implemented CI/CD workflows
+
+
+
+
+
+
+
+
+
+
+
 
 
 
