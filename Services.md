@@ -1,25 +1,170 @@
 # Services
 
-## Auth service
-1. Reliability of auth service: 
-* here I want to prevent the cold start feature of the service using these attributes because I want my latency value to be low for the auth service. I also think this will affect the user experience 
-auth.service.yaml ( from project folder )
-```
-autoscaling.knative.dev/minScale: "1"   # Minimum number of pods
-autoscaling.knative.dev/maxScale: "10"  # Maximum number of pods
-```
-* Maintains at least one pod running at all times
-* Eliminates cold start latency which is crucial for authentication flows
-* Scales up to 10 pods to handle traffic spikes
-* Benefits user experience by maintaining consistent response times
+## Auth Service
 
+### Reliability & Scaling 🔄
+#### Knative Configuration
+```yaml
+autoscaling.knative.dev/minScale: "1"
+autoscaling.knative.dev/maxScale: "10"
 ```
-containerConcurrency: 10 
+
+* Service reliability is prioritized:
+  * **Minimum Scale**: 1 pod always running to eliminate cold starts
+  * **Maximum Scale**: Up to 10 pods for traffic spikes
+  * **Performance**: Optimized for authentication workflows
+
+#### Container Configuration
+```yaml
+containerConcurrency: default
 ```
-* Each pod handles up to 10 concurrent requests
-* Prevents pod overload while maximizing resource utilization
-* Helps maintain stable response times under load
-> But, the containerConcurrency value for this service is not realistic at all, so I will edit it in the future. 
+* Uses default Knative concurrency settings
+* Automatically balances request handling
+
+### Architecture 🏗️
+#### Protocol
+* Built with **gRPC** and Protocol Buffers
+* User roles hierarchy:
+  ```protobuf
+  enum UserRole {
+      ADMIN = 0
+      USER = 1
+      GUEST = 2
+      DIRECTOR = 4
+      MANAGER = 5
+  }
+  ```
+
+#### Storage
+* **Database**: PostgreSQL
+* **Persistence**: Reliable user data storage
+* **Configuration**: Environment-based setup
+
+### ⚠️ Security Considerations
+#### Current Implementation
+* **Important Note**: JWT (JSON Web Tokens) authentication is **NOT** implemented
+* Current token generation mechanism may need enhancement
+* Recommended future improvements:
+  * Implement JWT for secure token-based authentication
+  * Add refresh token mechanism
+  * Include token expiration
+  * Implement proper token validation
+
+### API Endpoints 🔌
+#### 1. Register
+```protobuf
+rpc Register(RegisterRequest) returns (RegisterResponse)
+```
+* Creates new user accounts
+* Collects user profile information
+* Assigns user roles
+
+#### 2. Login
+```protobuf
+rpc Login(LoginRequest) returns (LoginResponse)
+```
+* Authenticates users
+* Returns user details and token
+* **Note**: Currently using basic token mechanism (needs JWT implementation)
+
+#### 3. Update User
+```protobuf
+rpc UpdateUser(UpdateUserRequest) returns (UpdateUserResponse)
+```
+* Updates user information
+* All fields are optional
+* Supports partial updates
+
+#### 4. Delete User
+```protobuf
+rpc DeleteUser(DeleteUserRequest) returns (DeleteUserResponse)
+```
+* Removes user accounts
+* Returns success status
+
+### Data Structure 📊
+#### User Profile
+```protobuf
+message UserProfile {
+    string first_name = 1
+    string last_name = 2
+    optional string phone = 3
+    optional string image_id = 4
+    bool is_user_premium = 5
+}
+```
+
+#### User Authentication
+```protobuf
+message LoginRequest {
+    string email = 1
+    string password = 2
+}
+
+message LoginResponse {
+    // ... other fields ...
+    string token = 8    // Note: Not JWT
+}
+```
+
+### Security 🔒
+#### Database Credentials
+* Secure storage in Kubernetes secrets:
+  ```yaml
+  env:
+    - name: DB_USER
+      valueFrom:
+        secretKeyRef:
+          name: postgres-secret
+          key: POSTGRES_USER
+    - name: DB_PASSWORD
+      valueFrom:
+        secretKeyRef:
+          name: postgres-secret
+          key: POSTGRES_PASSWORD
+  ```
+
+#### Database Configuration
+* Uses ConfigMap for database name:
+  ```yaml
+  - name: DB_NAME
+    valueFrom:
+      configMapKeyRef:
+        name: postgres-config
+        key: POSTGRES_DB
+  ```
+
+### Monitoring 📡
+#### Health Checks
+```yaml
+readinessProbe:
+  tcpSocket:
+    port: 8080
+```
+* TCP socket probe for availability
+* Port 8080 monitoring
+
+### Deployment 🚀
+* **Image**: `bedirhangull/hrcubo-auth-service:0.2`
+* **Port**: 8080 (gRPC)
+* **Database**: PostgreSQL connection required
+
+### Future Improvements 🔄
+1. **Security Enhancements**:
+   * Implement JWT authentication
+   * Add refresh tokens
+   * Add token expiration
+   * Implement secure password hashing (if not already present)
+
+2. **Additional Features**:
+   * Password reset functionality
+   * Email verification
+   * Two-factor authentication
+   * Session management
+
+3. **Performance**:
+   * Implement caching for frequently accessed data
+   * Optimize database queries
 
 ## Log Service
 
