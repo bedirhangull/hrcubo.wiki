@@ -21,8 +21,6 @@ containerConcurrency: 10
 * Helps maintain stable response times under load
 > But, the containerConcurrency value for this service is not realistic at all, so I will edit it in the future. 
 
-# Services
-
 ## Log Service
 
 ### Reliability & Scaling 🔄
