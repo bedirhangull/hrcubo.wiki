@@ -87,6 +87,11 @@ Project Link: https://github.com/bedirhangull/hexcraft
 # Day 16 (Nov 6)
 * Implemented CI/CD workflows
 
+# Day 17 (8 November)
+* I want to remove the ports section from the service yaml file, because kservices should work without the ports section. 
+* But when I tried to run it this way, I couldn't send requests to the services.
+* I will try to solve on tomorrow
+
 
 
 
