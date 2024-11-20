@@ -87,10 +87,27 @@ Project Link: https://github.com/bedirhangull/hexcraft
 # Day 16 (Nov 6)
 * Implemented CI/CD workflows
 
-# Day 17 (8 November)
+# Day 17 (18 November)
 * I want to remove the ports section from the service yaml file, because kservices should work without the ports section. 
 * But when I tried to run it this way, I couldn't send requests to the services.
 * I will try to solve on tomorrow
+
+# Day 18 (19 November)
+* For the transactions in the auth service, I now contact the log service and log the transactions.
+> just for register
+* I wrote an external service for PostgreSQL 
+
+# Day 18 (20 November)
+* For the transactions in the auth service, I now contact the log service for the remaining operations and log the transactions
+> Login
+> Delete
+> Update
+* I wrote endpoint URL controller. If we are in the local we send a request to localhost for prod we will request the URL of kservice
+
+
+
+
+
 
 
 
