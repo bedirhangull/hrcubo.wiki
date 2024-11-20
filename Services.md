@@ -1,6 +1,6 @@
 # Services
 
-## Auth Service
+## 📶 Auth Service
 
 ### Reliability & Scaling 🔄
 #### Knative Configuration
@@ -170,7 +170,7 @@ readinessProbe:
 ***
 
 
-## Log Service
+## 📶 Log Service
 
 ### Reliability & Scaling 🔄
 #### Knative Configuration
