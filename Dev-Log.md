@@ -102,7 +102,22 @@ Project Link: https://github.com/bedirhangull/hexcraft
 > Login
 > Delete
 > Update
-* I wrote endpoint URL controller. If we are in the local we send a request to localhost for prod we will request the URL of kservice
+* I wrote endpoint URL controller. If we are in the local we send a request to localhost for prod we will request the URL of service
+
+# Day 19 (21 November)
+* I installed redis using helm
+* Connection from auth service is done
+
+# Day 20 (22 November)
+* Get service URL func issue fixed
+* Cache implementation for auth service done. For these services: 
+> Register
+> Login
+> Update
+> Delete
+
+
+
 
 
 
