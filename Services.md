@@ -166,7 +166,14 @@ readinessProbe:
    * Implement caching for frequently accessed data
    * Optimize database queries
 
-### Future of service 🗞️
+### History of service 🗞️
+1. In register rpc call 
+   * Register call > Create Log rpc call
+   * Login call > Create Log rpc call
+   * Update call > Create Log rpc call
+   * Delete call > Create Log rpc call
+
+
 
 
 
