@@ -80,35 +80,35 @@ Project Link: https://github.com/bedirhangull/hexcraft
 * Performance testing:
   - Conducted load tests using hey CLI
 
-# Day 15 (Nov 5)
+# Day 16 (Nov 5)
 * Implemented tests for log service
 * Evaluated Bazel but decided against it for HRcubo, as the project will primarily use a single programming language. May reconsider if project expands to multiple languages.
 
-# Day 16 (Nov 6)
+# Day 17 (Nov 6)
 * Implemented CI/CD workflows
 
-# Day 17 (18 November)
+# Day 18 (18 November)
 * I want to remove the ports section from the service yaml file, because kservices should work without the ports section. 
 * But when I tried to run it this way, I couldn't send requests to the services.
 * I will try to solve on tomorrow
 
-# Day 18 (19 November)
+# Day 19 (19 November)
 * For the transactions in the auth service, I now contact the log service and log the transactions.
 > just for register
 * I wrote an external service for PostgreSQL 
 
-# Day 18 (20 November)
+# Day 20 (20 November)
 * For the transactions in the auth service, I now contact the log service for the remaining operations and log the transactions
 > Login
 > Delete
 > Update
 * I wrote endpoint URL controller. If we are in the local we send a request to localhost for prod we will request the URL of service
 
-# Day 19 (21 November)
+# Day 21 (21 November)
 * I installed redis using helm
 * Connection from auth service is done
 
-# Day 20 (22 November)
+# Day 22 (22 November)
 * Get service URL func issue fixed
 * Cache implementation for auth service done. For these services: 
 > Register
