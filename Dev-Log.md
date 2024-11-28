@@ -116,6 +116,13 @@ Project Link: https://github.com/bedirhangull/hexcraft
 > Update
 > Delete
 
+# Day 23 (23 November)
+* I tried to monitor collection metrics using Prometheus and Grafana
+> https://knative.dev/docs/serving/observability/metrics/collecting-metrics/
+
+# Day 24 (25 November)
+* I started a new dx open-source tool. ( proto file generator )
+
 
 
 
