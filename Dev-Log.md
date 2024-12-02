@@ -123,6 +123,13 @@ Project Link: https://github.com/bedirhangull/hexcraft
 # Day 24 (25 November)
 * I started a new dx open-source tool. ( proto file generator )
 
+# Day 25 ( 02 December)
+* I decided the name of proto file parser
+* I created new repository: : https://github.com/bedirhangull/protolex
+
+
+
+
 
 
 
